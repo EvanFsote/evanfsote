@@ -1,0 +1,6 @@
+{
+  "name": "Gilla2D",
+  "description": "Juego 2D multijugador estilo Gorilla Tag ambientado en un laboratorio abandonado aún iluminado, con físicas de movimiento, skins personalizadas y escape de un mono gris infectado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
